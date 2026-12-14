@@ -1,0 +1,51 @@
+# === 敏感資料與憑證（嚴禁入庫） ===
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*secret*
+*token*
+*個資*
+*名單*
+*通訊錄*
+
+# === 系統與編輯器暫存檔 ===
+Thumbs.db
+.DS_Store
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.swp
+*.log
+
+# === 大型二進位與歷年原始參考檔（本地保留，不納入 Git） ===
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.skp
+*.skb
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.psd
+*.ai
+
+# === 前端與靜態網頁建置快取 ===
+node_modules/
+dist/
+build/
+.firebase/
+.wrangler/
+.cache/
