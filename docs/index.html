@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>成大科普十年歷程館｜從綠建築到 GenAI-VR 跨齡共創（103–115 年度）</title>
+  <meta name="description" content="國立成功大學土木工程學系賴啟銘教授團隊攜手臺師大、正修科大與臺南市合作中小學及高中，103 至 115 年度科普活動完整演進脈絡與 GenAI-VR 跨齡共創專區。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">NCKU</span>
+        <span class="brand-text">
+          <strong>成大科普十年歷程館</strong>
+          <small>103–115 年度科普活動檔案與共創展示</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主導覽">
+        <a href="#timeline">歷年時間軸</a>
+        <a href="#evolution">三大演進主軸</a>
+        <a href="#genai-vr">114–115 GenAI-VR</a>
+        <a href="#teachers">教師實務回饋</a>
+        <a href="#compare">計畫比較表</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero 區 -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">國科會／科技部大眾科學教育計畫・十年深耕紀實</div>
+        <h1>從綠建築創造式學習<br />走向 <span>GenAI-VR 跨齡共創</span></h1>
+        <p class="hero-lead">
+          由<strong>國立成功大學土木工程學系（賴啟銘特聘教授團隊）</strong>領軍，攜手國立臺灣師範大學科教所、正修科技大學建築系，以及臺南市勝利國小、後壁國小／國中／高中與重溪國小，十餘年來持續以「建築生活空間」為起點，串聯繪本、3D 列印、機器人、VR 與生成式 AI，打造偏鄉跨校共學典範。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">探索 103–115 時間軸</a>
+          <a class="btn btn-secondary" href="#genai-vr">檢視 114–115 GenAI-VR 專區</a>
+        </div>
+
+        <div class="stats-grid" id="stats-grid" aria-label="計畫核心統計"></div>
+      </div>
+    </section>
+
+    <!-- 歷年互動時間軸 -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">TIMELINE 103–115</span>
+            <h2>歷年科普活動互動時間軸</h2>
+            <p class="section-desc">依發展階段篩選，點擊任一年度卡片即可展開完整計畫檔案、活動設計與量化成果。</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="依發展階段篩選">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部年度 (7)</button>
+            <button class="filter-btn" data-filter="foundation" role="tab" aria-selected="false">綠建築奠基 (103–106)</button>
+            <button class="filter-btn" data-filter="smart" role="tab" aria-selected="false">智慧創客與跨校 (107–112)</button>
+            <button class="filter-btn" data-filter="genai" role="tab" aria-selected="false">VR 與 GenAI 共創 (113–115)</button>
+          </div>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline-list" id="timeline-list" aria-label="年度卡片清單"></div>
+          <aside class="detail-panel" id="detail-panel" aria-live="polite">
+            <!-- JS 動態填入選定年度細節 -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三大演進主軸 -->
+    <section id="evolution" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">EVOLUTION AXES</span>
+            <h2>十年演進三大主軸</h2>
+            <p class="section-desc">切換不同視角，快速掌握計畫從「綠建築」演化為「小—高—大 GenAI-VR 共創生態」的縱貫脈絡。</p>
+          </div>
+          <div class="axis-tabs" role="tablist" aria-label="演進主軸切換">
+            <button class="axis-btn active" data-axis="theme" role="tab" aria-selected="true">科普主題內涵</button>
+            <button class="axis-btn" data-axis="tech" role="tab" aria-selected="false">科技工具演進</button>
+            <button class="axis-btn" data-axis="collab" role="tab" aria-selected="false">跨齡合作生態</button>
+          </div>
+        </div>
+
+        <div class="evolution-board" id="evolution-board">
+          <!-- JS 動態渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 114–115 GenAI-VR 專區 -->
+    <section id="genai-vr" class="section section-feature">
+      <div class="container">
+        <div class="feature-header">
+          <div>
+            <span class="eyebrow eyebrow-light">FEATURED PROJECT · NSTC 114-2515-S-006-008</span>
+            <h2>114–115 年度旗艦專區：GenAI-VR 跨齡共創模式</h2>
+            <p class="feature-desc">
+              執行期間：<strong>114/08/01 ～ 115/07/31</strong> ｜ 核定經費：<strong>840,000 元</strong> ｜ 參與學校：重溪國小、後壁高中、成功大學、正修科技大學
+            </p>
+          </div>
+          <div class="feature-pill">「讓平面塗鴉與 AI 想像，成為可走入的足尺度 3D 世界」</div>
+        </div>
+
+        <div class="workflow-grid" id="workflow-grid">
+          <!-- JS 動態渲染 4 步驟 -->
+        </div>
+        <div class="workflow-detail" id="workflow-detail" aria-live="polite">
+          <!-- JS 動態顯示選定步驟說明 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 現場教師回饋精粹 -->
+    <section id="teachers" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">FIELD INSIGHTS</span>
+            <h2>第一線教師實務回饋精粹</h2>
+            <p class="section-desc">彙整勝利國小與後壁國小授課教師歷年實踐回饋，作為 115 年度課程設計與現場執行指南。</p>
+          </div>
+          <div class="insight-tabs" role="tablist" aria-label="教師回饋分類">
+            <button class="insight-btn active" data-insight="curriculum" role="tab" aria-selected="true">適齡與跨科融入</button>
+            <button class="insight-btn" data-insight="pedagogy" role="tab" aria-selected="false">有效教學法</button>
+            <button class="insight-btn" data-insight="support" role="tab" aria-selected="false">現場挑戰與支援</button>
+          </div>
+        </div>
+
+        <div class="insight-grid" id="insight-grid">
+          <!-- JS 動態渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 歷年計畫比較表 -->
+    <section id="compare" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">ARCHIVE TABLE</span>
+            <h2>歷年計畫快速比較表</h2>
+            <p class="section-desc">支援即時關鍵字篩選（例如輸入「VR」、「重溪」、「後壁」、「機器人」或「3D」）。</p>
+          </div>
+          <div class="table-tools">
+            <label class="search-box">
+              <span class="sr-only">搜尋歷年計畫</span>
+              <input type="search" id="table-search" placeholder="搜尋年度、學校、科技關鍵字..." />
+            </label>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>年度</th>
+                <th>計畫名稱與編號</th>
+                <th>執行期間</th>
+                <th>參與學校</th>
+                <th>核心科技與媒介</th>
+                <th>核定經費／狀態</th>
+              </tr>
+            </thead>
+            <tbody id="compare-tbody">
+              <!-- JS 動態渲染 -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>成大科普十年歷程館（103–115 年度）</strong>
+        <p>主責團隊：國立成功大學土木工程學系賴啟銘特聘教授、國立臺灣師範大學劉湘瑤教授、正修科技大學黃子凌助理教授、重溪國小吳建邦校長及歷年合作學校師生。</p>
+      </div>
+      <div class="footer-meta">
+        <span>資料已去識別化處理・不含個人隱私資料</span>
+        <span>部署就緒：GitHub Pages / Cloudflare Pages / Firebase Hosting</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
