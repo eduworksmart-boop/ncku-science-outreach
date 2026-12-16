@@ -46,6 +46,7 @@ desktop.ini
 node_modules/
 dist/
 build/
+.cloudflare/
 .firebase/
 .wrangler/
 .cache/

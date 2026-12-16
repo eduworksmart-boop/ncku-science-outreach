@@ -5,8 +5,8 @@
 - **主要用途與目標**：115 年度科普活動規劃、計畫／報告撰寫與教材整理，並支援靜態網頁（活動網站／互動教材）部署。
 - **本機工作目錄**：`d:\antigravity OS\成大科普活動`
 - **預設分支**：`main`
-- **遠端儲存庫**：GitHub 私有儲存庫（`eduworksmart-boop/ncku-science-outreach`，以實際建立結果為準）
-- **部署目標**：靜態網頁部署（如 GitHub Pages / Cloudflare / Firebase，視實際網頁專案結構決定）
+- **遠端儲存庫**：GitHub 去個資公開典藏儲存庫（`https://github.com/eduworksmart-boop/ncku-science-outreach`，僅收錄通過 0 個資稽核之 `output/`、`docs/` 與專案管理檔）
+- **部署目標**：Cloudflare Workers 靜態策展網站（`https://ncku-science-outreach.eduworksmart.workers.dev/`，使用 `cf deploy docs`）
 - **Obsidian 專案駕駛艙**：`H:\我的雲端硬碟\2ndbrain\成大科普活動\專案工作流程.md`
 - **當日專案日誌**：`H:\我的雲端硬碟\2ndbrain\成大科普活動\每日紀錄\YYYY-MM-DD.md`
 
