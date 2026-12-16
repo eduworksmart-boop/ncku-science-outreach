@@ -1,27 +1,30 @@
 # 專案進度交接（Handoff）
 
-- **最後更新時間**：2026-12-16 15:30
+- **最後更新時間**：2026-12-16 16:14
 - **作業電腦**：`M4690GWAPC2F`
-- **目前階段**：已完成 99–115 年度（16 年 9 案）去個資公開典藏整理、Cloudflare Workers 互動策展網站正式部署與三館互連
-- **線上互動策展網站**：`https://ncku-science-outreach.eduworksmart.workers.dev/`（Cloudflare Version ID：`d2006bfe-09df-47a7-bd21-7eb257f3e68e`）
+- **目前階段**：已完成 99–115 年度（16 年 9 案）公開典藏、八大零肖像教具模型視覺圖鑑、四館數位典藏雙向互連閉環，以及 116 構想／簡報／校長領導佐證素材
+- **線上互動策展網站（本館 ②）**：`https://ncku-science-outreach.eduworksmart.workers.dev/`（最新 Cloudflare Version ID：`7e70d798-6d47-4f46-9eaa-73d999d219bd`）
+- **四館互連姊妹站**：
+  - 館 ① 新東永續文資（2007–2013）：`https://xindong-sustainable-campus.eduworksmart.workers.dev/`
+  - 館 ③ 後壁永續老屋（2015–2022）：`https://houbi-sustainable-campus.eduworksmart.workers.dev/`
+  - 館 ④ 重溪 5G 新科技（112–115）：`https://chongxi-5g-new-tech.eduworksmart.workers.dev/`
 - **GitHub 公開典藏庫**：`https://github.com/eduworksmart-boop/ncku-science-outreach`（`PUBLIC`）
-- **遠端 Push 狀態**：已全數推送至 `origin/main`（`eduworksmart-boop/ncku-science-outreach`），並已完成 Cloudflare Workers 線上部署
+- **遠端 Push 狀態**：已全數推送至 `origin/main`（`eduworksmart-boop/ncku-science-outreach`），並已完成 Cloudflare Workers 四館互連與視覺圖鑑線上部署
 
-## 本次（2026-12-16）完成事項
-1. **新增歷年原件 SHA-256 去重與全文解析（補齊 99–115 年 16 年全脈絡）**：
-   - 完成工作區 24 份原始檔案指紋比對，新增解析 99、103、111、113、114–115 年度共 5 份關鍵正式成果報告，並辨識 6 份重複複本。
-   - 產出並更新 `output/` 共 **12 份去個資典藏檔**：`00－原始檔案盤點與去重對照清冊.md`、`歷年科普活動總覽與演進脈絡.md`（16 年版）、`歷年科普活動比較表.csv`（UTF-8 BOM），以及 `output/歷年專檔/` 下 9 份獨立年度深度專檔（通過 100% 零個資安全稽核）。
-2. **「成大 × 臺南偏鄉科普十六年策展」網站改版與公開典藏（方案 A）**：
-   - 將 `docs/` 全面升級為 99–115 年度 9 案策展版（含四大時期篩選、直連 GitHub 閱讀完整專檔按鈕、111 年跨齡科技五層級解構矩陣、114–115 年 Canva AI / Stable Diffusion / DALL-E / SketchUp / Enscape VR 分級工具鏈專區）。
-   - 將 GitHub 儲存庫切換為 `PUBLIC` 去個資公開典藏庫並完成零斷鏈驗證。
-3. **Cloudflare Workers 部署上線與三館互連**：
-   - 建立 `package.json` 並以 `cf deploy docs` 正式發布至 `https://ncku-science-outreach.eduworksmart.workers.dev/`。
-   - 整合姊妹館 ① 後壁國小永續校園與老屋活化（`houbi-sustainable-campus.eduworksmart.workers.dev`）與姊妹館 ② 重溪國小 5G 新科技計畫（`chongxi-5g-new-tech.eduworksmart.workers.dev`）完成「三館互連」專區。
+## 本日（2026-12-16）完成事項彙總
+1. **歷年原件 SHA-256 去重與 99–115 年 16 年全脈絡典藏（`output/`）**：
+   - 完成工作區 24 份原件指紋比對，新增解析 99、103、111、113、114–115 年度正式成果報告，產出 `00－原始檔案盤點與去重對照清冊.md`、16 年總覽、CSV 比較表與 `歷年專檔/` 9 份獨立年度深度專檔（100% 零個資稽核通過）。
+2. **策展網站全面升級與八大零肖像教具模型視覺圖鑑（`docs/`）**：
+   - 新增 `docs/images/` 8 張經人工逐張審核零人物肖像之代表影像（99 年五合一電子測溫板、綠建築概念屋、太陽能雙能源專利車、103 年《忍者村的遷移》繪本封面、104–107 年學童立體模型屋與日式宿舍 mBot 機器人、113–114 年重溪學童塗鴉轉譯 3D Enscape 建築與 VR 平台畫面），支援年度面板縮圖與 Lightbox 放大檢視。
+   - 完成與新東、後壁、重溪三館一致之「**辦學與跨校共創四部曲：四館數位典藏互連**」雙向閉環並部署至 Cloudflare Workers。
+3. **116 前瞻提案、15 頁簡報講稿與校長跨校領導佐證（`output/延伸應用與簡報素材/`）**：
+   - `01－116年度國科會科普計畫延續構想書草稿.md`（多模態 AI 淨零建築診斷 × WebXR 雲端共遊 2.0）
+   - `02－十六年科普成果簡報大綱與15頁逐頁講稿.md`
+   - `03－校長辦學與跨校課程領導佐證摘要（四部曲整合論述）.md`
 
 ## 下一步待辦
-1. 可於另外兩座姊妹網站（`2016永續校園`、`重溪國小 5G 新科技`）同步補上回連本館之按鈕，形成三館雙向閉環導覽。
-2. 若後續有活動精選照片（經去識別化／授權確認）或 115／116 年度新提計畫申請書，可隨時擴充至 `output/` 與 `docs/`。
-3. 依 16 年四期演進脈絡，協助產出新年度計畫簡報或學術論文／教案發表素材。
+1. 依國科會 116 年度徵件時程，將 `01－116年度國科會科普計畫延續構想書草稿.md` 擴寫為正式申請表件（CM01–CM03）並與成大賴啟銘教授、臺師大劉湘瑤教授、正修科大黃子凌教授團隊會商定稿。
+2. 需要對外發表或參與獎項評選時，直接以 `02` 與 `03` 號延伸文件轉製為正式簡報（PPTX／互動簡報）或評選書面佐證。
 
 ## 已知阻礙與注意事項
 - 無阻礙。
