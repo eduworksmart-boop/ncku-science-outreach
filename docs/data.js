@@ -3,7 +3,8 @@
 
 const GITHUB_REPO_URL = "https://github.com/eduworksmart-boop/ncku-science-outreach";
 const GITHUB_OUTPUT_URL = `${GITHUB_REPO_URL}/tree/main/output`;
-const SISTER_SITE_URL = "https://houbi-sustainable-campus.eduworksmart.workers.dev/";
+const SISTER_HOUBI_URL = "https://houbi-sustainable-campus.eduworksmart.workers.dev/";
+const SISTER_CHONGXI_URL = "https://chongxi-5g-new-tech.eduworksmart.workers.dev/";
 
 function getArchiveFileUrl(fileName) {
   return `${GITHUB_REPO_URL}/blob/main/output/${encodeURIComponent("歷年專檔")}/${encodeURIComponent(fileName)}`;

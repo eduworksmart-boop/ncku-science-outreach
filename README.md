@@ -2,8 +2,9 @@
 
 本公開典藏儲存庫收錄 **國立成功大學土木工程學系（賴啟銘特聘教授團隊）** 攜手國立臺灣師範大學科教所（劉湘瑤教授）、正修科技大學建築系（黃子凌助理教授）、高師大工教系、南台科大機械系，以及臺南市合作學校（吳建邦校長跨三校協同推動：**新東國小 → 後壁國小 → 重溪國小**，串聯勝利國小、新泰國小、後壁國中、後壁高中與屏東田子國小）於 **民國 99–115 年度（2010–2026）** 執行之 **9 個國科會／科技部科普與節能教育計畫階段** 結構化整理成果（共 **12 份去個資 Markdown／CSV 典藏檔**）。
 
-- **線上互動策展網站**：https://ncku-science-outreach.eduworksmart.workers.dev/
-- **姊妹策展網站（後壁國小永續校園與老屋活化 2015–2022）**：https://houbi-sustainable-campus.eduworksmart.workers.dev/
+- **線上互動策展網站（本館）**：https://ncku-science-outreach.eduworksmart.workers.dev/
+- **姊妹策展網站 ①（後壁國小永續校園與老屋活化 2015–2022）**：https://houbi-sustainable-campus.eduworksmart.workers.dev/
+- **姊妹策展網站 ②（重溪國小 5G 新科技計畫成果與教案彙編 112–115）**：https://chongxi-5g-new-tech.eduworksmart.workers.dev/
 
 > **隱私與原始檔案說明**：本公開儲存庫**僅收錄已完成 0 個資稽核之文字整理成果（`output/`）、互動策展網頁（`docs/`）與專案管理檔**；含有個人身分證字號、私人聯絡電話、學生作品姓名名冊與大型二進位原件（`.pdf`、`.doc`、`.docx`、`.skp`、`.skb`）均留存於本機工作區，由 `.gitignore` 嚴格排除未上傳至公開儲存庫。
 
