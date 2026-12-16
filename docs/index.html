@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>成大 × 臺南偏鄉科普十六年策展｜從綠建築、智慧物聯網到 GenAI-VR 跨齡共創（99–115 年度）</title>
-  <meta name="description" content="國立成功大學土木工程學系賴啟銘特聘教授團隊攜手臺師大、正修科大、高師大、南台科大與臺南新東國小、後壁國小／國中／高中、重溪國小等校，2010–2026（99–115 年度）9 案 12 份去個資公開典藏策展。" />
+  <meta name="description" content="國立成功大學土木工程學系賴啟銘特聘教授團隊攜手臺師大、正修科大、高師大、南台科大與臺南新東國小、後壁國小／國中／高中、重溪國小等校，2010–2026（99–115 年度）9 案去個資公開典藏策展。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
@@ -22,11 +22,12 @@
       </a>
       <nav class="site-nav" aria-label="主導覽">
         <a href="#timeline">9 案典藏時間軸</a>
+        <a href="#gallery">教具與模型圖鑑</a>
         <a href="#evolution">十六年演進</a>
         <a href="#matrix">跨齡解構矩陣</a>
         <a href="#genai-vr">GenAI-VR 共創</a>
         <a href="#compare">計畫總表</a>
-        <a href="#sister">三館互連</a>
+        <a href="#sister">四館互連</a>
       </nav>
     </div>
   </header>
@@ -39,11 +40,11 @@
         <div class="hero-badge">國科會／科技部科普與節能教育計畫｜2010–2026 去個資公開檔案策展</div>
         <h1>從綠建築創造式學習<br />走向 <span>GenAI-VR 跨齡共創</span></h1>
         <p class="hero-lead">
-          橫跨 <strong>16 年（民國 99–115 年度）</strong>、完整彙整 <strong>9 大計畫階段與 12 份去個資典藏文件</strong>。記錄<strong>國立成功大學土木工程學系（賴啟銘特聘教授團隊）</strong>攜手臺師大科教所、正修科大建築系及多所大學夥伴，與臺南鄉村小校（<strong>新東國小 → 後壁國小 → 重溪國小</strong>，吳建邦校長長期協同）及勝利國小、後壁國中、後壁高中共同走過的科學傳播與偏鄉賦能之路。
+          橫跨 <strong>16 年（民國 99–115 年度）</strong>、完整彙整 <strong>9 大計畫階段與 15 份去個資典藏與延伸應用文件</strong>。記錄<strong>國立成功大學土木工程學系（賴啟銘特聘教授團隊）</strong>攜手臺師大科教所、正修科大建築系及多所大學夥伴，與臺南鄉村小校（<strong>新東國小 → 後壁國小 → 重溪國小</strong>，吳建邦校長長期協同）及勝利國小、後壁國中、後壁高中共同走過的科學傳播與偏鄉賦能之路。
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#timeline">探索 9 案公開典藏庫 →</a>
-          <a class="btn btn-secondary" href="#genai-vr">看懂 114–115 GenAI-VR 模式</a>
+          <a class="btn btn-secondary" href="#gallery">瀏覽歷年教具與 3D 圖鑑</a>
           <a class="btn btn-ghost" href="https://github.com/eduworksmart-boop/ncku-science-outreach/tree/main/output" target="_blank" rel="noopener noreferrer">GitHub 典藏目錄 ↗</a>
         </div>
 
@@ -58,7 +59,7 @@
           <div>
             <span class="eyebrow">ARCHIVE TIMELINE · 99–115</span>
             <h2>九大計畫階段互動典藏庫（2010–2026）</h2>
-            <p class="section-desc">依四大發展時期篩選，點擊左側任一年度卡片即可檢視完整成果摘要，並可一鍵開啟 GitHub 閱讀該年度完整 Markdown 專檔。</p>
+            <p class="section-desc">依四大發展時期篩選，點擊左側任一年度卡片即可檢視完整成果摘要、代表教具影像，並可一鍵開啟 GitHub 閱讀該年度完整 Markdown 專檔。</p>
           </div>
           <div class="filter-bar" role="tablist" aria-label="依發展時期篩選">
             <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部計畫 (9)</button>
@@ -71,15 +72,28 @@
 
         <div class="timeline-layout">
           <div class="timeline-list" id="timeline-list" aria-label="年度卡片清單"></div>
-          <aside class="detail-panel" id="detail-panel" aria-live="polite">
-            <!-- JS 動態填入選定年度細節與 GitHub 專檔按鈕 -->
-          </aside>
+          <aside class="detail-panel" id="detail-panel" aria-live="polite"></aside>
         </div>
       </div>
     </section>
 
+    <!-- 新增：十六年代表教具與跨齡共創視覺圖鑑（Gallery） -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">ARTIFACT &amp; MODEL GALLERY</span>
+            <h2>十六年代表教具與跨齡共創視覺圖鑑</h2>
+            <p class="section-desc">精選自歷年國科會／科技部正式成果報告之純教具、原創繪本、手工模型屋、mBot 機器人與 3D VR 建築轉譯影像（全數經零人物肖像與零個資檢核，點擊任一圖卡可放大檢視）。</p>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
     <!-- 十六年三大演進主軸 -->
-    <section id="evolution" class="section section-alt">
+    <section id="evolution" class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -99,7 +113,7 @@
     </section>
 
     <!-- 跨齡科技五層級解構與重新封裝矩陣（111 報告核心方法論） -->
-    <section id="matrix" class="section">
+    <section id="matrix" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
@@ -202,25 +216,32 @@
       </div>
     </section>
 
-    <!-- 公開典藏與三館互連專區 -->
+    <!-- 四館數位典藏互連專區（與新東、後壁、重溪完全對齊雙向閉環） -->
     <section id="sister" class="section">
       <div class="container">
         <div class="dual-banner">
           <div class="dual-copy">
-            <span class="eyebrow eyebrow-light">TRILOGY ARCHIVES · 成大跨校科普 × 後壁永續老屋 × 重溪 5G 新科技</span>
-            <h2>辦學與跨校共創三部曲：三館數位典藏互連</h2>
+            <span class="eyebrow eyebrow-light">FOUR-SITE DIGITAL ARCHIVE · 新東歷史建築 × 成大跨校科普 × 後壁永續老屋 × 重溪 5G 新科技</span>
+            <h2>辦學與跨校共創四部曲：四館數位典藏互連</h2>
             <p>
-              這 16 年的綠建築與智慧生活科普課程與在地校本發展緊密交織——在<strong>後壁國小（2015–2022）</strong>，104 年度的《Pop Up 我的綠建築！》科普模組化為永續校園改造與日治木造／磚造宿舍活化的教育靈魂；到了<strong>重溪國小（2023–2026）</strong>，更與教育部 <strong>5G 新科技學習示範學校</strong>場域深度融合，成就 VR 足尺度空間感知與 GenAI 跨齡共創。歡迎一鍵穿梭三座成果策展網站與公開典藏庫：
+              這 16 年的綠建築與智慧生活科普課程與在地校本發展緊密交織——從<strong>新東國小（2007–2013）</strong>的永續校園與歷史建築金質獎及 99 年國科會綠建築節能車起點、在<strong>後壁國小（2015–2022）</strong>轉化為永續校園改造與日治木造／磚造宿舍活化的教育靈魂，並一路匯流至<strong>重溪國小（112–115 年度）</strong>5G 新科技學習示範學校與 GenAI-VR 跨齡共創。歡迎一鍵穿梭四座成果策展站台：
             </p>
-            <div class="dual-actions">
-              <a class="btn btn-light" href="https://houbi-sustainable-campus.eduworksmart.workers.dev/" target="_blank" rel="noopener noreferrer">
-                姊妹館 ①：後壁國小永續校園與老屋活化（2015–2022）↗
+            <div class="four-site-links" aria-label="四館數位典藏連結">
+              <a class="four-site-link" href="https://xindong-sustainable-campus.eduworksmart.workers.dev/" target="_blank" rel="noopener noreferrer">
+                <span>姊妹館 ①：新東國小永續校園與歷史建築（2007–2013）</span>
+                <span aria-hidden="true">↗</span>
               </a>
-              <a class="btn btn-light" href="https://chongxi-5g-new-tech.eduworksmart.workers.dev/" target="_blank" rel="noopener noreferrer">
-                姊妹館 ②：重溪國小 5G 新科技計畫成果彙編（112–115）↗
+              <div class="four-site-current" aria-current="page">
+                <span>本館 ②：成大 × 臺南偏鄉科普十六年策展（99–115 年度）</span>
+                <span class="current-pill">現正瀏覽</span>
+              </div>
+              <a class="four-site-link" href="https://houbi-sustainable-campus.eduworksmart.workers.dev/" target="_blank" rel="noopener noreferrer">
+                <span>姊妹館 ③：後壁國小永續校園與老屋活化（2015–2022）</span>
+                <span aria-hidden="true">↗</span>
               </a>
-              <a class="btn btn-outline-light" href="https://github.com/eduworksmart-boop/ncku-science-outreach" target="_blank" rel="noopener noreferrer">
-                本館 GitHub 去個資公開典藏庫（12 份 Markdown/CSV）↗
+              <a class="four-site-link" href="https://chongxi-5g-new-tech.eduworksmart.workers.dev/" target="_blank" rel="noopener noreferrer">
+                <span>姊妹館 ④：重溪國小 5G 新科技計畫成果彙編（112–115）</span>
+                <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -228,15 +249,22 @@
             <li>
               <span class="check-dot">✓</span>
               <div>
-                <strong>100% 零個資安全稽核</strong>
-                <p>所有公開 Markdown 與網頁均已排除身分證字號、私人電話與學生姓名清冊，原始二進位檔留存本機不入庫。</p>
+                <strong>100% 零個資與零肖像安全稽核</strong>
+                <p>所有公開 Markdown、延伸簡報素材與網頁圖鑑均已排除個人證號、電話、名冊與學童肖像；<a class="inline-light-link" href="https://github.com/eduworksmart-boop/ncku-science-outreach" target="_blank" rel="noopener noreferrer">前往本館 GitHub 公開典藏庫 ↗</a>。</p>
               </div>
             </li>
             <li>
               <span class="check-dot">✓</span>
               <div>
-                <strong>SHA-256 原件去重檢核</strong>
-                <p>工作區 24 份歷年原件全數完成指紋比對與去重清冊建檔，確保引用數據與計畫編號精確無誤。</p>
+                <strong>四館雙向閉環策展</strong>
+                <p>四座站台均已建立一致的四部曲導覽入口，完整呈現近二十年「軟體跨校科普 × 硬體永續文資 × 5G 沉浸流域共學」的長程教育實證。</p>
+              </div>
+            </li>
+            <li>
+              <span class="check-dot">✓</span>
+              <div>
+                <strong>116 年度前瞻構想與簡報就緒</strong>
+                <p>公開典藏庫已同步收錄 116 年度延續構想書草稿、15 頁成果簡報講稿與跨校課程領導佐證摘要，支援後續計畫提案與學術交流。</p>
               </div>
             </li>
           </ul>
@@ -245,6 +273,19 @@
     </section>
   </main>
 
+  <!-- 圖片放大檢視 Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="關閉預覽">✕</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <span class="insight-tag" id="lightbox-badge"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
@@ -252,8 +293,8 @@
         <p>主責與合作團隊：國立成功大學土木工程學系賴啟銘特聘教授、國立臺灣師範大學劉湘瑤優聘教授、正修科技大學黃子凌助理教授、國立高雄師範大學王仁俊特聘教授、南台科技大學陳榮洪教授，以及吳建邦校長與歷年合作中小學、高中師生團隊。</p>
       </div>
       <div class="footer-meta">
-        <span>去個資公開典藏・不含個人隱私資料</span>
-        <span>Cloudflare Workers 靜態策展部署</span>
+        <span>去個資公開典藏・不含個人隱私與未授權肖像</span>
+        <span>Cloudflare Workers 四館互連部署</span>
       </div>
     </div>
   </footer>

@@ -1,4 +1,4 @@
-// 成大 × 臺南偏鄉科普十六年策展 — 互動控制邏輯
+// 成大 × 臺南偏鄉科普十六年策展 — 互動控制邏輯（含教具模型圖鑑 Lightbox 與四館互連）
 
 (function () {
   let currentFilter = "all";
@@ -6,6 +6,22 @@
   let currentAxis = "theme";
   let selectedStepIndex = 0;
   let currentInsight = "curriculum";
+
+  // Lightbox 開關
+  function openLightbox(item) {
+    const modal = document.getElementById("lightbox-modal");
+    document.getElementById("lightbox-img").src = item.src;
+    document.getElementById("lightbox-img").alt = item.title;
+    document.getElementById("lightbox-badge").textContent = item.yearBadge;
+    document.getElementById("lightbox-title").textContent = item.title;
+    document.getElementById("lightbox-desc").textContent = item.caption;
+    modal.hidden = false;
+  }
+
+  function closeLightbox() {
+    const modal = document.getElementById("lightbox-modal");
+    modal.hidden = true;
+  }
 
   // 1. 渲染 Hero 統計卡片
   function renderStats() {
@@ -26,7 +42,7 @@
       .join("");
   }
 
-  // 2. 渲染時間軸清單與詳細面板（含方案 A 直連 GitHub 專檔按鈕）
+  // 2. 渲染時間軸清單與詳細面板（含代表教具縮圖與方案 A 直連 GitHub 專檔按鈕）
   function getFilteredProjects() {
     if (currentFilter === "all") return PROJECTS_DATA;
     return PROJECTS_DATA.filter((p) => p.phase === currentFilter);
@@ -76,6 +92,30 @@
     const panel = document.getElementById("detail-panel");
     const p = PROJECTS_DATA.find((item) => item.id === selectedProjectId) || PROJECTS_DATA[0];
     const archiveUrl = getArchiveFileUrl(p.archiveFile);
+    const relatedImgs = (typeof GALLERY_ITEMS !== "undefined" ? GALLERY_ITEMS : []).filter(
+      (g) => g.yearId === p.id || (p.id === "y112" && g.yearId === "y113")
+    );
+
+    const thumbsHtml =
+      relatedImgs.length > 0
+        ? `
+      <div class="detail-block">
+        <h4>本階段代表教具／數位作品實照（點擊放大）</h4>
+        <div class="detail-thumbs">
+          ${relatedImgs
+            .map(
+              (g) => `
+            <button type="button" class="detail-thumb-btn" data-gid="${g.id}">
+              <img src="${g.src}" alt="${g.title}" loading="lazy" />
+              <span>${g.title}</span>
+            </button>
+          `
+            )
+            .join("")}
+        </div>
+      </div>
+    `
+        : "";
 
     panel.innerHTML = `
       <div class="detail-header">
@@ -131,6 +171,8 @@
         </ul>
       </div>
 
+      ${thumbsHtml}
+
       <div class="detail-footer">
         <span class="detail-file-hint">典藏檔：output/歷年專檔/${p.archiveFile}</span>
         <a class="btn btn-primary" href="${archiveUrl}" target="_blank" rel="noopener noreferrer">
@@ -138,9 +180,44 @@
         </a>
       </div>
     `;
+
+    panel.querySelectorAll(".detail-thumb-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const found = GALLERY_ITEMS.find((x) => x.id === btn.dataset.gid);
+        if (found) openLightbox(found);
+      });
+    });
   }
 
-  // 3. 渲染十六年三大演進主軸
+  // 3. 渲染八大教具與模型視覺圖鑑
+  function renderGallery() {
+    const grid = document.getElementById("gallery-grid");
+    if (!grid || typeof GALLERY_ITEMS === "undefined") return;
+
+    grid.innerHTML = GALLERY_ITEMS.map(
+      (g) => `
+      <button type="button" class="gallery-card" data-gid="${g.id}">
+        <div class="gallery-img-wrap">
+          <img src="${g.src}" alt="${g.title}" loading="lazy" />
+          <span class="gallery-year-tag">${g.yearBadge}</span>
+        </div>
+        <div class="gallery-body">
+          <h3>${g.title}</h3>
+          <p>${g.caption}</p>
+        </div>
+      </button>
+    `
+    ).join("");
+
+    grid.querySelectorAll(".gallery-card").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const found = GALLERY_ITEMS.find((x) => x.id === btn.dataset.gid);
+        if (found) openLightbox(found);
+      });
+    });
+  }
+
+  // 4. 渲染十六年三大演進主軸
   function renderEvolution() {
     const board = document.getElementById("evolution-board");
     const axis = EVOLUTION_AXES[currentAxis];
@@ -165,7 +242,7 @@
     `;
   }
 
-  // 4. 渲染 111 年度跨齡科技五層級解構矩陣
+  // 5. 渲染 111 年度跨齡科技五層級解構矩陣
   function renderMatrix() {
     const tbody = document.getElementById("matrix-tbody");
     tbody.innerHTML = DECONSTRUCTION_MATRIX.map(
@@ -181,7 +258,7 @@
     ).join("");
   }
 
-  // 5. 渲染 114–115 GenAI-VR 四階段共創專區
+  // 6. 渲染 114–115 GenAI-VR 四階段共創專區
   function renderWorkflow() {
     const grid = document.getElementById("workflow-grid");
     const detail = document.getElementById("workflow-detail");
@@ -220,7 +297,7 @@
     `;
   }
 
-  // 6. 渲染教師回饋與田野實證
+  // 7. 渲染教師回饋與田野實證
   function renderInsights() {
     const grid = document.getElementById("insight-grid");
     const items = TEACHER_INSIGHTS[currentInsight] || [];
@@ -237,7 +314,7 @@
       .join("");
   }
 
-  // 7. 渲染歷年計畫比較表（含即時搜尋與專檔直連按鈕）
+  // 8. 渲染歷年計畫比較表（含即時搜尋與專檔直連按鈕）
   function renderTable(keyword = "") {
     const tbody = document.getElementById("compare-tbody");
     const q = keyword.trim().toLowerCase();
@@ -331,11 +408,24 @@
     searchInput.addEventListener("input", (e) => {
       renderTable(e.target.value);
     });
+
+    const lbModal = document.getElementById("lightbox-modal");
+    const lbClose = document.getElementById("lightbox-close");
+    if (lbClose) lbClose.addEventListener("click", closeLightbox);
+    if (lbModal) {
+      lbModal.addEventListener("click", (e) => {
+        if (e.target === lbModal) closeLightbox();
+      });
+    }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lbModal && !lbModal.hidden) closeLightbox();
+    });
   }
 
   // 初始化
   renderStats();
   renderTimeline();
+  renderGallery();
   renderEvolution();
   renderMatrix();
   renderWorkflow();

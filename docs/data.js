@@ -3,8 +3,77 @@
 
 const GITHUB_REPO_URL = "https://github.com/eduworksmart-boop/ncku-science-outreach";
 const GITHUB_OUTPUT_URL = `${GITHUB_REPO_URL}/tree/main/output`;
+const SISTER_XINDONG_URL = "https://xindong-sustainable-campus.eduworksmart.workers.dev/";
 const SISTER_HOUBI_URL = "https://houbi-sustainable-campus.eduworksmart.workers.dev/";
 const SISTER_CHONGXI_URL = "https://chongxi-5g-new-tech.eduworksmart.workers.dev/";
+
+// 十六年代表教具與跨齡共創視覺圖鑑（100% 零人物肖像・零個資）
+const GALLERY_ITEMS = [
+  {
+    id: "g1",
+    yearId: "y99",
+    yearBadge: "99 年度（2010）",
+    title: "五合一電子顯示溫度量測樣品板",
+    src: "./images/01-y99-temp-board.jpg",
+    caption: "成大綠建築團隊依新東、田子國小首輪教學回饋改良，整合草地、珍珠板、金屬、木材與透明壓克力五種建材與內建電子溫度計，供學童進行日照與噴霧散熱實驗。"
+  },
+  {
+    id: "g2",
+    yearId: "y99",
+    yearBadge: "99 年度（2010）",
+    title: "太陽能與雨水回收「綠建築概念模型屋」",
+    src: "./images/02-y99-green-house.jpg",
+    caption: "整合太陽能光電斜屋頂、小型風力發電、雨水收集管線、開窗通風與室內 LED 照明之實體示範教具。"
+  },
+  {
+    id: "g3",
+    yearId: "y99",
+    yearBadge: "99 年度（國內專利申請）",
+    title: "太陽能／鈕扣電池雙能源切換模型車教具",
+    src: "./images/03-y99-solar-car-patent.png",
+    caption: "南台科大與合作國小教師共同研發並申請國內專利之 DIY 四驅車大小教具，具備雙能源切換開關與可調傾角太陽能板。"
+  },
+  {
+    id: "g4",
+    yearId: "y103",
+    yearBadge: "103 年度（科技大觀園推廣）",
+    title: "原創綠建築科普繪本《忍者村的遷移》",
+    src: "./images/04-y103-picture-book.jpg",
+    caption: "團隊自編自繪之核心科普繪本，同步轉化為紙本、互動翻頁電子書與配音影音三種媒體，於勝利、新泰、新東國小推廣並上傳國科會科技大觀園。"
+  },
+  {
+    id: "g5",
+    yearId: "y104",
+    yearBadge: "104–107 年度",
+    title: "國小學童「我心中的綠建築」3D 立體模型屋",
+    src: "./images/05-y104-107-student-model.png",
+    caption: "學童從繪本閱讀與戶外建築踏查出發，將生態水池、植栽綠化、斜屋頂與自然採光理念由 2D 設計圖立體化為 3D 模型屋。"
+  },
+  {
+    id: "g6",
+    yearId: "y107",
+    yearBadge: "107 年度（日式宿舍實境）",
+    title: "智慧綠建築小創客「mBot 循跡導覽機器人」",
+    src: "./images/06-y107-mbot-dorm.png",
+    caption: "於後壁國小屋齡 77 年日式木造宿舍木地板上進行程式邏輯測試，結合「哆啦 A 夢時光機」故事腳本沿路線導覽綠建築聚落。"
+  },
+  {
+    id: "g7",
+    yearId: "y113",
+    yearBadge: "112–113 年度",
+    title: "重溪國小學童塗鴉轉譯之 3D Enscape 建築模型",
+    src: "./images/07-y113-sketchup-3d-building.png",
+    caption: "成大與正修科大科學志工運用 SketchUp 與 Enscape 即時渲染，將重溪國小學童充滿童趣的平面塗鴉忠實建構為藍天白雲下的立體 3D 數位建築。"
+  },
+  {
+    id: "g8",
+    yearId: "y114",
+    yearBadge: "113–115 年度",
+    title: "「我的房子・我的體驗」VR 平台與控制器介面",
+    src: "./images/08-y114-vr-platform.jpg",
+    caption: "將學生創作之 3D 建築與 GenAI 空間導入 VR 沉浸平台，學童可透過雙手控制器以足尺度走入室內、檢視門窗比例並互訪同學作品。"
+  }
+];
 
 function getArchiveFileUrl(fileName) {
   return `${GITHUB_REPO_URL}/blob/main/output/${encodeURIComponent("歷年專檔")}/${encodeURIComponent(fileName)}`;
