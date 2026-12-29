@@ -4,4 +4,4 @@
 
 - 進度交接與待辦請參閱 [handoff.md](./handoff.md)。
 - 專案說明與目錄概覽請參閱 [README.md](./README.md)。
-- Obsidian 專案駕駛艙：`H:\我的雲端硬碟\2ndbrain\成大科普活動\專案工作流程.md`
+- Obsidian 專案駕駛艙：`I:\我的雲端硬碟\2ndbrain\專案\_已歸檔\成大科普活動\專案工作流程.md`
